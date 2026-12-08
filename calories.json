@@ -1,0 +1,63 @@
+{
+    "obiectiv": 2767,
+    "zile": {
+        "2026-12-08": [
+            {
+                "nume": "cartofi prajiti",
+                "grame": 200.0,
+                "kcal": 624.0,
+                "proteine": 6.8,
+                "carbo": 82.0,
+                "grasimi": 30.0
+            },
+            {
+                "nume": "Salam de Sibiu",
+                "grame": 200.0,
+                "kcal": 942.0,
+                "proteine": 46.0,
+                "carbo": 4.0,
+                "grasimi": 82.0
+            },
+            {
+                "nume": "branza telemea",
+                "grame": 100.0,
+                "kcal": 264.0,
+                "proteine": 17.0,
+                "carbo": 1.0,
+                "grasimi": 21.0
+            },
+            {
+                "nume": "Ciorba De Vacuta",
+                "grame": 250.0,
+                "kcal": 87.5,
+                "proteine": 9.8,
+                "carbo": 3.5,
+                "grasimi": 3.8
+            },
+            {
+                "nume": "Biscuiti digestivi cu scortisoara",
+                "grame": 2.0,
+                "kcal": 8.7,
+                "proteine": 0.2,
+                "carbo": 1.2,
+                "grasimi": 0.3
+            },
+            {
+                "nume": "Roger Napolitane toffee",
+                "grame": 65.0,
+                "kcal": 328.7,
+                "proteine": 4.2,
+                "carbo": 39.2,
+                "grasimi": 17.2
+            },
+            {
+                "nume": "Lay's MAX Paprika",
+                "grame": 50.0,
+                "kcal": 258.4,
+                "proteine": 3.4,
+                "carbo": 25.0,
+                "grasimi": 15.2
+            }
+        ]
+    }
+}

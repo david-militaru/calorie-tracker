@@ -1,0 +1,2 @@
+Librarii necesare:
+-requests
