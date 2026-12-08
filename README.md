@@ -2,11 +2,12 @@
 
 Proiect realizat de: Militaru David-Cristian, Caruntu David-Ioan.
 Proiectul prezinta o aplicatie simpla unde se pot introduce mancarea si gramajul, iar aceasta calculeaza caloriile, proteinele, carbohidratii si grasimile pe zi.
+Este utila in a tine evidenta a cat consumi si de a-ti seta limite in functie de obiectivele tale.
 
 
 ## Functionalitate
 
-- se introduc mancarea si gramele, iar aplicatia arata caloriile si macronutrientii: proteine, carbo, grasimi
+- se introduc mancarea si gramajul, iar aplicatia arata caloriile si macronutrientii: proteine, carbo, grasimi
 - intai cauta intr-o lista definita in cod (merge si local, fara internet)
 - daca nu gaseste acolo, cauta pe net pe Open Food Facts
 - daca nu gaseste deloc sau nu e ce trebuie, se pot introduce manual valorile la 100g
