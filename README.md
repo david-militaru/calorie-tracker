@@ -1,30 +1,31 @@
 # Calorie Tracker
 
-Proiect in Python facut cu tkinter de Militaru David-Cristian si Caruntu David. E o aplicatie simpla unde bagi ce mananci si cate grame si iti calculeaza caloriile, proteinele, carbohidratii si grasimile pe zi.
+Proiect realizat de: Militaru David-Cristian, Caruntu David-Ioan.
+Proiectul prezinta o aplicatie simpla unde se pot introduce mancarea si gramajul, iar aceasta calculeaza caloriile, proteinele, carbohidratii si grasimile pe zi.
 
-## Ce face
 
-- bagi mancarea si gramele si iti arata caloriile si macro (proteine, carbo, grasimi)
-- intai cauta intr-o lista facuta de noi in cod (merge si fara net)
+## Functionalitate
+
+- se introduc mancarea si gramele, iar aplicatia arata caloriile si macronutrientii: proteine, carbo, grasimi
+- intai cauta intr-o lista definita in cod (merge si local, fara internet)
 - daca nu gaseste acolo, cauta pe net pe Open Food Facts
-- daca nu gaseste deloc sau nu e ce trebuie, poti sa bagi tu de mana valorile la 100g
-- salveaza tot ce ai mancat in calories.json pe fiecare zi, ca sa nu se stearga cand inchizi programul
-- poti sa stergi o mancare din lista daca ai bagat gresit
+- daca nu gaseste deloc sau nu e ce trebuie, se pot introduce manual valorile la 100g
+- salveaza tot ce s-a introdus in calories.json pe fiecare zi, ca sa nu se stearga cand se inchide programul
+- se poate sterge o mancare din lista daca a fost introdusa gresit
 - are buton pentru ultimele 7 zile si face media
 - are calculator de BMI
-- poti sa iti pui un obiectiv zilnic de calorii ori manual, ori sa ti-l calculeze el
+- se poate seta un obiectiv zilnic de calorii ori manual, ori sa fie calculat automat
 
 ## Fisiere
 
-- gui.py - aici e interfata (pe asta il pornesti)
+- gui.py - acesta contine interfata
 - api.py - lista locala cu alimente si partea care cauta pe Open Food Facts
-- logica.py - partea care salveaza in json si face calculele pentru BMI, total si obiectiv
+- calorie_tracker.py - partea care salveaza in json si face calculele pentru BMI, total si obiectiv
 
 ## Librarii necesare
 
 Trebuie instalat doar `requests` (pentru cautarea pe net). Restul (`tkinter`, `json`, `os`, `datetime`) sunt deja in Python.
-
-Daca nu ai `requests`, programul tot merge dar doar cu alimentele locale si bagat de mana.
+Daca nu este instalat `requests`, programul tot merge, dar doar cu alimentele locale si introducere manuala.
 
 ## Formule
 
@@ -35,6 +36,6 @@ Daca nu ai `requests`, programul tot merge dar doar cu alimentele locale si baga
 
 ## Observatii
 
-- Cand cauta pe net poate sa stea cateva secunde pana gaseste, nu s-a blocat.
-- La unele produse de pe net nu au trecuti macronutrientii si atunci pune 0.
-- Fisierul calories.json se face singur prima data cand adaugi ceva.
+- Cand cauta pe net poate dura cateva secunde pana gaseste.
+- Unelor produse de pe net nu sunt trecuti macronutrientii si atunci pune 0.
+- Fisierul calories.json se creeaza singur prima data cand se adauga ceva.
