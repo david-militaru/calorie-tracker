@@ -2,7 +2,7 @@
 
 Proiect realizat de: Militaru David-Cristian, Caruntu David-Ioan.
 Proiectul prezinta o aplicatie simpla unde se pot introduce mancarea si gramajul, iar aceasta calculeaza caloriile, proteinele, carbohidratii si grasimile pe zi.
-Este utila in a tine evidenta a cat consumi si de a-ti seta limite in functie de obiectivele tale.
+Este utila in a tine evidenta a cat consumi si de a-ti seta obiective in functie de nevoile tale.
 
 
 ## Functionalitate
