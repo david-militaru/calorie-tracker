@@ -190,7 +190,7 @@ def fereastra_bmi():
         try:
             g = float(eg.get().strip().replace(",", "."))
             h = float(eh.get().strip().replace(",", "."))
-            if g <= 0 or h <= 0:
+             if g <= 0 or g> 400 or h <= 0 or h>300:
                 raise ValueError
         except ValueError:
             rez_lbl.config(text="Date invalide!", fg="red")
