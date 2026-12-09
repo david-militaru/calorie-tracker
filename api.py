@@ -3,7 +3,7 @@ try:
 except ImportError:
     requests = None
 
-HEADERS = {"User-Agent": "CalorieTracker-ProiectScoala/1.0"}
+HEADERS = {"User-Agent": "CalorieTracker/1.0"}
 
 ALIMENTE = {
     "mar": (52, 0.3, 14, 0.2),
